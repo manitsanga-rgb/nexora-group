@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>NEXORA GROUP – BTP et négoce de cacao</title>
+<meta name="claude:search" content="Site vitrine de NEXORA GROUP, entreprise active dans le BTP (construction, génie civil) et l’agrobusiness (achat et vente de cacao). Hero animé avec dessins qui se tracent, deux pôles d’activité, étapes de la filière cacao et formulaire de contact. Palette cacao, béton et or.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&family=Figtree:wght@400;600&display=swap">
+<style>
+:root{--bg:#F4F2ED;--ink:#241711;--mute:#6b5d54;--line:#d8d2c7;--cocoa:#2B1810;--gold:#E3A72F;--leaf:#4C6B3F;--conc:#CFCAC0;--card:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a110c;--ink:#f1ebe2;--mute:#a99b8f;--line:#3a2a20;--card:#251810;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1a110c;--ink:#f1ebe2;--mute:#a99b8f;--line:#3a2a20;--card:#251810;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:400 1rem/1.6 Figtree,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.logo{font-family:"Bricolage Grotesque",Georgia,sans-serif;line-height:1.02;letter-spacing:-.02em}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}
+#bar{position:fixed;left:0;top:0;height:3px;width:0;background:var(--gold);z-index:30}
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:800;font-size:1.3rem}.logo small{font:600 .65rem Figtree,sans-serif;color:var(--gold);margin-left:6px;letter-spacing:.14em}
+nav{display:flex;gap:18px;font-size:.9rem;font-weight:600}nav a{color:var(--ink);text-decoration:none}
+nav a:hover{color:var(--gold)}
+@media(max-width:560px){nav a:nth-child(3){display:none}nav{gap:12px;font-size:.82rem}}
+.hero{padding:48px 0 30px;position:relative}
+h1{font-weight:800;font-size:clamp(2.6rem,11vw,6.2rem)}
+h1 span{display:block;overflow:hidden}
+h1 i{display:block;font-style:normal;transform:translateY(105%);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
+h1 span:nth-child(2) i{animation-delay:.15s}h1 span:nth-child(3) i{animation-delay:.3s}
+@keyframes up{to{transform:none}}
+.lead{max-width:520px;margin-top:22px;color:var(--mute);font-size:1.08rem;opacity:0;animation:fade .8s .8s forwards}
+@keyframes fade{to{opacity:1}}
+.cta{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap;opacity:0;animation:fade .8s 1s forwards}
+.btn{display:inline-block;padding:13px 24px;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:none;font-family:inherit;font-size:1rem;cursor:pointer;transition:transform .2s,background .2s}
+.btn.p{background:var(--gold);border-color:var(--gold);color:#241711}
+.btn:hover{transform:translateY(-3px)}
+.art{margin-top:34px;border-top:1px solid var(--line);padding-top:10px}
+.art svg{width:100%;height:auto;display:block;overflow:visible}
+.art path,.art line{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.art .g{stroke:var(--gold)}.art .l{stroke:var(--leaf)}
+.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:dr 2.6s .4s ease forwards}
+.d2{animation-delay:1.1s}.d3{animation-delay:1.7s}
+@keyframes dr{to{stroke-dashoffset:0}}
+.sway{transform-origin:290px 40px;animation:sw 5s 3s ease-in-out infinite}
+@keyframes sw{50%{transform:rotate(3deg)}}
+.pod{transform-origin:520px 150px;animation:fl 6s 3s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-8px) rotate(-2deg)}}
+.mq{background:var(--cocoa);color:#f1ebe2;overflow:hidden;white-space:nowrap;padding:16px 0;margin-top:30px}
+.mq div{display:inline-block;animation:mq 28s linear infinite;font:800 1.5rem "Bricolage Grotesque",sans-serif}
+.mq b{color:var(--gold);margin:0 22px}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:72px 0}
+h2{font-weight:800;font-size:clamp(2rem,6vw,3.4rem);max-width:14em}
+.sub{color:var(--mute);max-width:540px;margin-top:14px}
+.poles{display:grid;gap:18px;margin-top:36px}
+@media(min-width:760px){.poles{grid-template-columns:1fr 1fr}}
+.pole{padding:30px;border-radius:6px;position:relative;overflow:hidden;transition:transform .35s}
+.pole:hover{transform:translateY(-6px)}
+.pole::after{content:"";position:absolute;right:-40px;bottom:-40px;width:160px;height:160px;border-radius:50%;opacity:.18;transition:transform .6s}
+.pole:hover::after{transform:scale(2.4)}
+.btp{background:var(--conc);color:#241711}.btp::after{background:#241711;border-radius:0}
+.cac{background:var(--cocoa);color:#f1ebe2}.cac::after{background:var(--gold)}
+.pole h3{font-size:1.9rem;margin-bottom:14px}
+.pole ul{list-style:none;padding:0}
+.pole li{padding:10px 0;border-top:1px solid currentColor;border-top-color:rgba(127,127,127,.35)}
+.steps{margin-top:40px;position:relative;padding-left:34px}
+.steps::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.steps .fill{position:absolute;left:9px;top:6px;width:2px;height:0;background:var(--gold)}
+.step{position:relative;padding-bottom:30px}
+.step::before{content:"";position:absolute;left:-33px;top:6px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:2px solid var(--line);transition:.4s}
+.step.on::before{background:var(--gold);border-color:var(--gold)}
+.step h3{font-size:1.4rem;margin-bottom:4px}.step p{color:var(--mute);max-width:520px}
+.why{background:var(--leaf);color:#fff}
+.why .grid{display:grid;gap:26px;margin-top:34px}
+@media(min-width:760px){.why .grid{grid-template-columns:repeat(3,1fr)}}
+.why h3{font-size:1.35rem;margin-bottom:6px}.why p{opacity:.9}
+.why .sub{color:#e6efe0}
+form{display:grid;gap:12px;margin-top:30px;max-width:560px}
+input,select,textarea{width:100%;padding:13px;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--ink);font:inherit}
+input:focus,select:focus,textarea:focus,.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-size:.9rem}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}
+.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}h1 i{transform:none}.lead,.cta,.rv{opacity:1;transform:none}.draw{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<header><div class="wrap"><div class="logo">NEXORA<small>GROUP</small></div>
+<nav><a href="#poles">Activités</a><a href="#cacao">Cacao</a><a href="#pourquoi">Pourquoi nous</a><a href="#contact">Contact</a></nav></div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+<h1><span><i>Construire.</i></span><span><i>Cultiver.</i></span><span><i>Échanger.</i></span></h1>
+<p class="lead">NEXORA GROUP réalise vos chantiers de BTP et achète et vend du cacao de qualité, de la plantation jusqu’à l’export.</p>
+<div class="cta"><a class="btn p" href="#contact">Demander un devis</a><a class="btn" href="#poles">Voir nos activités</a></div>
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 660 300">
+<line class="draw" pathLength="1" x1="10" y1="280" x2="650" y2="280"/>
+<g class="sway"><path class="g draw d2" pathLength="1" d="M200 280V60M200 60H330M200 60L265 18L330 60M310 60V140M180 60H200"/></g>
+<path class="draw d2" pathLength="1" d="M40 280V130H150V280M40 180H150M40 230H150M70 130V280M120 130V280"/>
+<g class="pod"><path class="l draw d3" pathLength="1" d="M430 150C430 90 480 40 520 40C560 40 610 90 610 150C610 210 560 260 520 260C480 260 430 210 430 150Z"/>
+<path class="l draw d3" pathLength="1" d="M520 40C495 100 495 200 520 260M520 40C545 100 545 200 520 260M520 40C470 110 475 190 520 260M520 40C570 110 565 190 520 260"/></g>
+</svg></div>
+</div>
+<div class="mq" aria-hidden="true"><div>
+<span>Gros œuvre<b>✦</b>Voirie et réseaux<b>✦</b>Génie civil<b>✦</b>Achat de cacao<b>✦</b>Vente de cacao<b>✦</b>Export<b>✦</b></span><span>Gros œuvre<b>✦</b>Voirie et réseaux<b>✦</b>Génie civil<b>✦</b>Achat de cacao<b>✦</b>Vente de cacao<b>✦</b>Export<b>✦</b></span></div></div>
+</div>
+
+<section id="poles"><div class="wrap">
+<h2 class="rv">Deux métiers, un seul groupe.</h2>
+<p class="sub rv">Le BTP donne forme aux projets. Le cacao fait vivre les territoires. NEXORA GROUP porte les deux avec la même exigence.</p>
+<div class="poles">
+<article class="pole btp rv"><h3 id="btp">BTP</h3><ul><li>Construction de bâtiments et de villas</li><li>Génie civil, fondations et terrassement</li><li>Voirie et réseaux divers</li><li>Suivi et conduite de chantier</li></ul></article>
+<article class="pole cac rv"><h3>Agrobusiness</h3><ul><li>Achat de cacao auprès des producteurs</li><li>Vente aux transformateurs et exportateurs</li><li>Contrôle qualité et traçabilité</li><li>Stockage et logistique</li></ul></article>
+</div></div></section>
+
+<section id="cacao" style="background:var(--card)"><div class="wrap">
+<h2 class="rv">Du champ au port, le cacao en quatre étapes.</h2>
+<div class="steps" id="steps"><div class="fill" id="fill"></div>
+<div class="step"><h3>Collecte</h3><p>Achat direct auprès des planteurs et des coopératives, au juste prix.</p></div>
+<div class="step"><h3>Contrôle qualité</h3><p>Tri, humidité et fermentation vérifiés fèves après fèves.</p></div>
+<div class="step"><h3>Stockage</h3><p>Séchage et entreposage dans de bonnes conditions jusqu’à l’expédition.</p></div>
+<div class="step"><h3>Vente et export</h3><p>Livraison aux acheteurs locaux et internationaux, avec documents en règle.</p></div>
+</div></div></section>
+
+<section class="why" id="pourquoi"><div class="wrap">
+<h2 class="rv">Pourquoi travailler avec NEXORA.</h2>
+<div class="grid">
+<div class="rv"><h3>Rigueur technique</h3><p>Des chantiers pilotés avec méthode, plans et délais respectés.</p></div>
+<div class="rv"><h3>Filière transparente</h3><p>Origine, qualité et prix du cacao expliqués à chaque étape.</p></div>
+<div class="rv"><h3>Un interlocuteur unique</h3><p>Un même groupe pour construire et pour commercer.</p></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap">
+<h2 class="rv">Parlons de votre projet.</h2>
+<p class="sub">Dites-nous ce dont vous avez besoin. Nous revenons vers vous rapidement.</p>
+<form id="f">
+<input id="n" placeholder="Votre nom" aria-label="Votre nom">
+<select id="d" aria-label="Domaine"><option>Projet BTP</option><option>Achat ou vente de cacao</option><option>Autre demande</option></select>
+<textarea id="m" rows="4" placeholder="Votre message" aria-label="Votre message"></textarea>
+<button class="btn p" type="button" id="s">Envoyer ma demande</button>
+</form></div></section>
+</main>
+<footer><div class="wrap">© 2026 NEXORA GROUP – BTP et agrobusiness · contact@nexora-group.com</div></footer>
+
+<script>
+(function(){
+var bar=document.getElementById('bar'),fill=document.getElementById('fill'),steps=document.querySelectorAll('.step'),box=document.getElementById('steps');
+function sc(){var h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);bar.style.width=(p*100)+'%';
+var r=box.getBoundingClientRect(),vh=window.innerHeight,k=Math.min(Math.max((vh*.7-r.top)/r.height,0),1);fill.style.height=(k*(r.height-12))+'px';
+steps.forEach(function(s){s.classList.toggle('on',s.getBoundingClientRect().top<vh*.7)});}
+addEventListener('scroll',sc,{passive:true});sc();
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}})},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+document.getElementById('s').onclick=function(){
+var b='Bonjour, je suis '+document.getElementById('n').value+'.\n\n'+document.getElementById('m').value;
+location.href='mailto:contact@nexora-group.com?subject='+encodeURIComponent('Demande – '+document.getElementById('d').value)+'&body='+encodeURIComponent(b);};
+})();
+</script>
+</body>
+</html>
