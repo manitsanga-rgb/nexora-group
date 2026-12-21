@@ -5,6 +5,7 @@
 <title>NEXORA GROUP – BTP et négoce de cacao</title>
 <meta name="claude:search" content="Site vitrine de NEXORA GROUP, entreprise active dans le BTP (construction, génie civil) et l’agrobusiness (achat et vente de cacao). Hero animé avec dessins qui se tracent, deux pôles d’activité, étapes de la filière cacao et formulaire de contact. Palette cacao, béton et or.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&family=Figtree:wght@400;600&display=swap">
 <style>
 :root{--bg:#F4F2ED;--ink:#241711;--mute:#6b5d54;--line:#d8d2c7;--cocoa:#2B1810;--gold:#E3A72F;--leaf:#4C6B3F;--conc:#CFCAC0;--card:#fff;
@@ -20,9 +21,11 @@ h1,h2,h3,.logo{font-family:"Bricolage Grotesque",Georgia,sans-serif;line-height:
 header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
 .logo{font-weight:800;font-size:1.3rem}.logo small{font:600 .65rem Figtree,sans-serif;color:var(--gold);margin-left:6px;letter-spacing:.14em}
+a.logo{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none}
+.logo img{display:block;width:38px;height:38px;border-radius:9px;flex:none}
 nav{display:flex;gap:18px;font-size:.9rem;font-weight:600}nav a{color:var(--ink);text-decoration:none}
 nav a:hover{color:var(--gold)}
-@media(max-width:560px){nav a:nth-child(3){display:none}nav{gap:12px;font-size:.82rem}}
+@media(max-width:560px){nav a:nth-child(3){display:none}nav{gap:12px;font-size:.82rem}.logo small{display:none}}
 .hero{padding:48px 0 30px;position:relative}
 h1{font-weight:800;font-size:clamp(2.6rem,11vw,6.2rem)}
 h1 span{display:block;overflow:hidden}
@@ -87,7 +90,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-si
 </head>
 <body>
 <div id="bar"></div>
-<header><div class="wrap"><div class="logo">NEXORA<small>GROUP</small></div>
+<header><div class="wrap"><a class="logo" href="#" aria-label="NEXORA GROUP, retour en haut"><img src="favicon.svg" alt="" width="38" height="38"><span>NEXORA<small>GROUP</small></span></a>
 <nav><a href="#poles">Activités</a><a href="#cacao">Cacao</a><a href="#pourquoi">Pourquoi nous</a><a href="#contact">Contact</a></nav></div></header>
 
 <main>
